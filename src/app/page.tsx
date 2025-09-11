@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import './home.css';
 import { 
   formatToDollars, 
@@ -306,9 +307,11 @@ export default function Home() {
         <div className="row" style={{color: "var(--muted)"}}>
           <div>© 2025 Solotto</div>
           <div>·</div>
-          <a href="#">Whitepaper</a>
+          <Link href="/whitepaper">Whitepaper</Link>
           <div>·</div>
           <a href="#">Rules</a>
+          <div>·</div>
+          <a href="/legal">Legal</a>
           <div>·</div>
           <a href="https://x.com/solottoonsol?s=21" target="_blank" rel="noopener">Follow on X</a>
         </div>
