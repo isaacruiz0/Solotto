@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Solatto | Official Site",
+  title: "Solotto | Official Site",
 };
 
 export default function RootLayout({

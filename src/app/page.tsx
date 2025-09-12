@@ -24,8 +24,6 @@ export default function Home() {
   // State for calculator
   const [holdAmount, setHoldAmount] = useState<string>('');
   const [needToTrade, setNeedToTrade] = useState<string>('$0');
-  const [remaining, setRemaining] = useState<string>('$0');
-  const [tip, setTip] = useState<string>('Enter your holding to see requirements.');
 
   const tokenAddress = 'Fv73EXJBRfctJzLVC3P7uQP6er6JU8b4KtDr4LQFpump';
   const poolAddress = '48caJmZzkhuzVqWMoiJhPoc8DkDi66Ut8aVXkroT9vHV';
@@ -79,12 +77,8 @@ export default function Home() {
     setHoldAmount(value);
     const hold = parseFloat(value || '0');
     const pct = 75 / 100;
-    const need = hold * pct;
-    const remain = Math.max(0, hold - need);
-    
+    const need = hold * pct;    
     setNeedToTrade(fmt(need));
-    setRemaining(fmt(remain));
-    setTip(pct === 1 ? '100% turnover qualifies for a +1 ticket booster (if enabled).' : '75% turnover meets eligibility.');
   };
 
   // Handle calculator button click
@@ -95,7 +89,7 @@ export default function Home() {
     <>
       <header>
         <nav>
-          <div className="brand"><span className="gradient">SOLOTTO</span> <span style={{opacity: 0.75}}>($LOTTO)</span></div>
+          <div className="brand"><span className="gradient">SOLOTTO</span> <span className="gradient"> ($LOTTO)</span></div>
           <ul>
             <li><a href="#how">How it works</a></li>
             <li><a href="#raffle">Weekly raffle</a></li>
@@ -138,18 +132,19 @@ export default function Home() {
           <div className="grid three">
             <div className="card">
               <div className="pill">1</div>
-              <h3>Buy $SOLT</h3>
-              <p className="label">Grab your bag on Solana (SPL token).</p>
+              <h3>Buy $LOTTO</h3>
+              {/* TODO: Add address */}
+              <p className="label">Grab your bag on Solana - CA:</p>
             </div>
             <div className="card">
               <div className="pill">2</div>
               <h3>Trade to qualify</h3>
-              <p className="label">Turnover ≥ 75% of your holdings each cycle.</p>
+              <p className="label">Turnover ≥ 75% of your holdings each cycle ( Monday - Sunday ).</p>
             </div>
             <div className="card">
               <div className="pill">3</div>
               <h3>Win the raffle</h3>
-              <p className="label">Winners drawn live every Monday on X.</p>
+              <p className="label">Winners drawn live every Monday on X</p>
             </div>
           </div>
         </section>
@@ -161,10 +156,10 @@ export default function Home() {
             <div className="card">
               <h3>Timeline</h3>
               <ul>
-                <li><span className="pill">Mon–Sun</span> trade window open</li>
-                <li><span className="pill">Sun</span> snapshot of eligible wallets</li>
-                <li><span className="pill">Mon</span> winners drawn live on X</li>
-                <li><span className="pill">Tue</span> prize payouts on-chain</li>
+                <li><span className="pill">Mon–Sun</span> Trade window open</li>
+                <li><span className="pill">Sun</span> Snapshot of eligible wallets ( Approximately 5 P.M PST )</li>
+                <li><span className="pill">Mon</span> Winners drawn live on X</li>
+                <li><span className="pill">Tue</span> Prize payouts on-chain</li>
               </ul>
             </div>
             <div>
@@ -174,42 +169,39 @@ export default function Home() {
                   <div className="pill" style={{background: "rgba(255,215,0,.15)", color: "#FFD700", marginBottom: "12px"}}>Tier 1</div>
                   <div style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Top 5%</div>
                   <div style={{fontSize: "18px", fontWeight: "900", marginBottom: "12px"}}>40% of pool</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Qualification:</div>
-                  <div style={{fontSize: "13px", marginBottom: "8px"}}>Hold ≥0.25% of Market Cap</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Tickets:</div>
-                  <div style={{fontSize: "13px", fontWeight: "600"}}>8× multiplier</div>
                 </div>
 
                 <div className="card tier-card" style={{borderLeft: "4px solid #C0C0C0", position: "relative", overflow: "hidden"}}>
                   <div className="pill" style={{background: "rgba(192,192,192,.15)", color: "#C0C0C0", marginBottom: "12px"}}>Tier 2</div>
-                  <div style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Next 15%</div>
+                  <div className='whitespace-nowrap' style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Next 15%</div>
                   <div style={{fontSize: "18px", fontWeight: "900", marginBottom: "12px"}}>30% of pool</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Qualification:</div>
-                  <div style={{fontSize: "13px", marginBottom: "8px"}}>Hold ≥0.12% of Market Cap</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Tickets:</div>
-                  <div style={{fontSize: "13px", fontWeight: "600"}}>4× multiplier</div>
                 </div>
 
                 <div className="card tier-card" style={{borderLeft: "4px solid #CD7F32", position: "relative", overflow: "hidden"}}>
                   <div className="pill" style={{background: "rgba(205,127,50,.15)", color: "#CD7F32", marginBottom: "12px"}}>Tier 3</div>
-                  <div style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Next 30%</div>
+                  <div className='whitespace-nowrap' style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Next 30%</div>
                   <div style={{fontSize: "18px", fontWeight: "900", marginBottom: "12px"}}>20% of pool</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Qualification:</div>
-                  <div style={{fontSize: "13px", marginBottom: "8px"}}>Hold ≥0.05% of Market Cap</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Tickets:</div>
-                  <div style={{fontSize: "13px", fontWeight: "600"}}>2× multiplier</div>
                 </div>
 
                 <div className="card tier-card" style={{borderLeft: "4px solid var(--accent)", position: "relative", overflow: "hidden"}}>
                   <div className="pill" style={{background: "rgba(20,241,149,.15)", color: "var(--accent)", marginBottom: "12px"}}>Tier 4</div>
-                  <div style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Next 50%</div>
+                  <div className='whitespace-nowrap' style={{fontSize: "14px", color: "var(--muted)", marginBottom: "8px"}}>Next 50%</div>
                   <div style={{fontSize: "18px", fontWeight: "900", marginBottom: "12px"}}>10% of pool</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Qualification:</div>
-                  <div style={{fontSize: "13px", marginBottom: "8px"}}>Hold ≥$50 minimum</div>
-                  <div style={{fontSize: "12px", color: "var(--muted)", marginBottom: "4px"}}>Tickets:</div>
-                  <div style={{fontSize: "13px", fontWeight: "600"}}>1× base</div>
                 </div>
               </div>
+              
+            </div>
+          </div>
+        </section>
+
+        {/* MINIMUM HOLDING REQUIREMENT */}
+        <section className="section">
+          <div className="container">
+            <div className="card" style={{textAlign: "center", maxWidth: "800px", margin: "0 auto"}}>
+              <h3 style={{fontSize: "20px", fontWeight: "700", marginBottom: "16px"}}>Minimum Holding Requirement</h3>
+              <p style={{fontSize: "16px", lineHeight: "1.6", color: "var(--muted)"}}>
+                To qualify for weekly drawings, each wallet must hold at least $50 USD worth of $LOTTO at the time of the snapshot. This threshold removes inactive "dust" wallets, keeping the drawing pool fair and giving engaged holders better odds of winning.
+              </p>
             </div>
           </div>
         </section>
@@ -242,8 +234,8 @@ export default function Home() {
             <ol>
               <li>Hold ≥ 0.025% of MC (T4 has a flat $50 minimum; dust wallets excluded)</li>
               <li>Trade ≥ 75% of your holdings within the cycle</li>
-              <li>Be in the snapshot at week's end</li>
-              <li>Winners: 1 per tier (4 total). If pool &gt; $10k → 2 per tier (8 total)</li>
+              <li>Be in the snapshot at week's end ( Approximately 5 P.M PST )</li>
+              <li>Winners: 1 per tier (4 total)</li>
             </ol>
             <p className="label">Full rules in the whitepaper. Growth & Infrastructure wallet is public on Solscan.</p>
           </div>
@@ -255,7 +247,7 @@ export default function Home() {
           <div className="card">
             <div className="row" style={{display: "flex", alignItems: "flex-end"}}>
               <div className="field" style={{flex: "1 1"}}>
-                <label htmlFor="hold">Your current $SOLT position (USD)</label>
+                <label htmlFor="hold">Your current $LOTTO position</label>
                 <input 
                   id="hold" 
                   type="number" 
@@ -273,15 +265,11 @@ export default function Home() {
             <div className="grid three" style={{marginTop: "16px"}}>
               <div className="kpi card">
                 <div className="label">You need to trade at least</div>
-                <div className="v">{needToTrade}</div>
+                <div className="v">{needToTrade} tokens</div>
               </div>
               <div className="kpi card">
-                <div className="label">Remaining after turnover</div>
-                <div className="v">{remaining}</div>
-              </div>
-              <div className="kpi card">
-                <div className="label">Tip</div>
-                <div className="v" style={{fontSize: "16px"}}>{tip}</div>
+                <div className="label">Remember</div>
+                <div className="v" style={{fontSize: "16px"}}>'75% turnover meets eligibility.</div>
               </div>
             </div>
             <p className="label" style={{marginTop: "10px"}}>Note: Calculator is for guidance only; eligibility is verified on-chain
@@ -292,14 +280,41 @@ export default function Home() {
         {/* FAQ */}
         <section id="faq" className="section">
           <h2 className="gradient">FAQ</h2>
-          <div className="card"><b>Is this financial advice?</b><br /><span className="label">No. Solotto is a community experiment.
-              Trading and raffles carry risk.</span></div>
+          <div className="card"><b>Is this financial advice?</b><br /><span className="label">Solotto is a fun and safe way to sharpen your trading skills — while giving you a weekly chance to win the raffle. Trading and raffles carry risk.</span></div>
           <div className="card"><b>How are prizes funded?</b><br /><span className="label">From Pump.fun creator fees only. 70% →
               Raffle pool, 30% → Growth & Infra wallet.</span></div>
           <div className="card"><b>How is eligibility verified?</b><br /><span className="label">On-chain data checks ≥75% turnover
-              (DEX swaps). Reports posted weekly.</span></div>
+              <a href="https://solscan.io/">solscan</a>. Reports posted weekly.</span></div>
           <div className="card"><b>Where do I see the treasury?</b><br /><span className="label">We'll publish the Growth & Infra
               wallet on Solscan at launch.</span></div>
+          <div className="card">
+            <b>How are winners selected?</b><br />
+            <span className="label">
+              <div style={{marginTop: "8px"}}>
+                <strong>1. Wallet Extraction:</strong> All eligible wallets are pulled from Solscan.
+              </div>
+              <div style={{marginTop: "8px"}}>
+                <strong>2. Filtering:</strong> Ineligible wallets (developer wallets, locked supply, and dust wallets) are removed.
+              </div>
+              <div style={{marginTop: "8px"}}>
+                <strong>3. Tier Categorization:</strong> Remaining wallets are sorted into their respective tiers.
+              </div>
+              <div style={{marginTop: "8px"}}>
+                <strong>4. Random Selection:</strong> One winner and two backup winners are chosen at random from each tier.
+              </div>
+              <div style={{marginTop: "8px"}}>
+                <strong>5. Eligibility Check:</strong> The selected winner's wallet is reviewed to confirm:
+                <ul style={{marginTop: "4px", paddingLeft: "20px"}}>
+                  <li>It meets the 75% holding turnover requirement during the lottery period.</li>
+                  <li>It held the correct amount of $LOTTO to qualify for its tier.</li>
+                  <li>If either condition fails, the winner is disqualified and the next backup wallet is selected.</li>
+                </ul>
+              </div>
+              <div style={{marginTop: "8px"}}>
+                <strong>6. Announcement & Prize:</strong> Once verified, the winner is announced on X and their prize is sent.
+              </div>
+            </span>
+          </div>
         </section>
       </main>
 

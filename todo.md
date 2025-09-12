@@ -8,5 +8,6 @@
 [✅] - Migrate to next.js implement multi-page 
 [✅] - Add legal page
 [✅] - Add whitepaper page
+[] - Below Tier box add info: Minimum Holding Requirement: To qualify for weekly drawings, each wallet must hold at least $50 USD worth of $LOTTO at the time of the snapshot. This threshold removes inactive “dust” wallets, keeping the drawing pool fair and giving engaged holders better odds of winning.
 [] - Display total amount of winnings, historically (utilize database?) 
 [] - Deploy site

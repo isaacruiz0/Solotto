@@ -9,7 +9,7 @@ export default function Whitepaper() {
         <section className="rounded-xl border border-white/10 bg-white/5 p-6 md:p-8">
           <h2 className="text-xl md:text-2xl font-bold">Overview</h2>
           <p className="mt-3 text-sm md:text-base text-foreground/80">
-            Solotto is a raffle-based token protocol on the Solana blockchain. Instead of buying lottery tickets, you earn entries by trading and holding Solotto ($SOLT). Each week, part of the trading volume funds a prize pool, and winners are chosen from eligible holders. This makes Solotto a gamified trading experience where traders can profit from swings and also have a chance at raffle prizes.
+            Solotto is a raffle-based token protocol on the Solana blockchain. Instead of buying lottery tickets, you earn entries by trading, holding, and selling Solotto ($LOTTO). Each week, part of the trading volume funds a prize pool, and winners are chosen from eligible holders. This makes Solotto a gamified trading experience where traders can profit from swings and also have a chance at raffle prizes.
           </p>
         </section>
 
@@ -17,6 +17,10 @@ export default function Whitepaper() {
           <h2 className="text-xl md:text-2xl font-bold">Fee Structure</h2>
           <p className="mt-3 text-sm md:text-base text-foreground/80">
             Pump.fun charges Creator, Protocol, and LP fees. Only the Creator fee funds Solotto’s raffle and infrastructure wallet. For example, at a $100k market cap, the Creator fee might be around 0.95%. This fee is used for the weekly prize pool and the growth wallet.
+          </p>
+          <p className="mt-3 text-sm md:text-base text-foreground/80">
+          Note: Creator fees are dynamic and change based on the market cap of $LOTTO.
+          For the full fee structure, visit: <a href="pump.fun/docs/fees">pump.fun/docs/fees</a>
           </p>
         </section>
 
