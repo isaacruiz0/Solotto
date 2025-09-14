@@ -76,7 +76,7 @@ export default function Home() {
   const handleCalculatorChange = (value: string) => {
     setHoldAmount(value);
     const hold = parseFloat(value || '0');
-    const pct = 75 / 100;
+    const pct = 50 / 100;
     const need = hold * pct;    
     setNeedToTrade(need.toString());
   };
