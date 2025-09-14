@@ -11,8 +11,8 @@
 [✅] - Below Tier box add info: Minimum Holding Requirement: To qualify for weekly drawings, each wallet must hold at least $50 USD worth of $LOTTO at the time of the snapshot. This threshold removes inactive “dust” wallets, keeping the drawing pool fair and giving engaged holders better odds of winning.
 [✅] - Deploy site
 [✅] - Add banner & Contract Address in empty zone 
-[] - Add white paper and legal in nav
-[] - Update Trade to Qualify markup
+[✅] - Add white paper and legal in nav
+[✅] - Update Trade to Qualify markup
 [] - Add social media links
 [] - Set up Domain: solotto.live
 [] - Hook up Solotto coin API for correct data

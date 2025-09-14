@@ -121,6 +121,8 @@ export default function Home() {
                 </div>
                 <div className="row">
                   <a className="btn" href="https://x.com/solottoonsol?s=21" target="_blank" rel="noopener">Follow on X</a>
+                  <a className="btn" href="https://www.tiktok.com/@solottoonsol?_t=ZP-8zgJOjULk9X&_r=1" target="_blank" rel="noopener">Follow on tiktok</a>
+                  <a className="btn" href="https://www.instagram.com/solottoonsol?igsh=bnY0YTFjbGxhdHQy&utm_source=qr" target="_blank" rel="noopener">Follow on instagram</a>
                   <a className="btn ghost" href="#rules">Read the Rules</a>
                 </div>
               </div>
@@ -145,7 +147,20 @@ export default function Home() {
             <div className="card">
               <div className="pill">2</div>
               <h3>Trade to qualify</h3>
-              <p className="label">Turnover ≥ 75% of your holdings each cycle ( Monday - Sunday ).</p>
+              <div style={{marginTop: "12px"}}>
+                <div style={{marginBottom: "12px", display: "flex", alignItems: "flex-start"}}>
+                  <span className="pill" style={{background: "rgba(20,241,149,.15)", color: "var(--accent)", marginRight: "8px", fontSize: "12px", minWidth: "20px", textAlign: "center"}}>•</span>
+                  <span className="label" style={{lineHeight: "1.4"}}>Snapshot every Sunday – you must be holding at the time of the weekly snapshot.</span>
+                </div>
+                <div style={{marginBottom: "12px", display: "flex", alignItems: "flex-start"}}>
+                  <span className="pill" style={{background: "rgba(20,241,149,.15)", color: "var(--accent)", marginRight: "8px", fontSize: "12px", minWidth: "20px", textAlign: "center"}}>•</span>
+                  <span className="label" style={{lineHeight: "1.4"}}>To stay eligible, you need to trade ≥75% of your holdings during each raffle cycle (Mon–Sun).</span>
+                </div>
+                <div style={{display: "flex", alignItems: "flex-start"}}>
+                  <span className="pill" style={{background: "rgba(20,241,149,.15)", color: "var(--accent)", marginRight: "8px", fontSize: "12px", minWidth: "20px", textAlign: "center"}}>•</span>
+                  <span className="label" style={{lineHeight: "1.4"}}>If you enter a new week with the same holdings as last week, you still need to meet the 75% turnover requirement to qualify for the next raffle.</span>
+                </div>
+              </div>
             </div>
             <div className="card">
               <div className="pill">3</div>
