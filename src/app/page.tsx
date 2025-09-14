@@ -97,6 +97,8 @@ export default function Home() {
             <li><a href="#rules">Rules</a></li>
             <li><a href="#calc">Turnover Calculator</a></li>
             <li><a href="#faq">FAQ</a></li>
+            <li><Link href="/legal">Legal</Link></li>
+            <li><Link href="/whitepaper">Whitepaper</Link></li>
           </ul>
         </nav>
       </header>
