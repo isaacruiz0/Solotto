@@ -132,14 +132,15 @@ export async function getWeeklyVolume(poolAddress: string): Promise<number | nul
 
   try { 
     const today = new Date();
-    const toDate = today.toISOString().split('T')[0];
+    const tomorrow = new Date(today);
+    tomorrow.setDate(today.getDate() + 1);
+    const toDate = tomorrow.toISOString().split('T')[0];
     const fromDate = getMondayOfCurrentWeek();
     const url = `https://solana-gateway.moralis.io/token/mainnet/pairs/${poolAddress}/ohlcv?timeframe=1w&currency=usd&fromDate=${fromDate}&toDate=${toDate}&limit=1`;
     const res = await fetch(url, options);
     const data = await res.json();
     const volume = parseInt(data?.result?.[0]?.volume ?? '0');
-    console.log('volume here');
-    console.log(volume);
+    console.log(data)
     return volume;
   } catch(err) {
     console.error('Error fetching weekly volume:', err);

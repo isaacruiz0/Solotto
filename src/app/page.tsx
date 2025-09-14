@@ -25,8 +25,8 @@ export default function Home() {
   const [holdAmount, setHoldAmount] = useState<string>('');
   const [needToTrade, setNeedToTrade] = useState<string>('');
 
-  const tokenAddress = 'Fv73EXJBRfctJzLVC3P7uQP6er6JU8b4KtDr4LQFpump';
-  const poolAddress = '48caJmZzkhuzVqWMoiJhPoc8DkDi66Ut8aVXkroT9vHV';
+  const tokenAddress = 'HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump';
+  const poolAddress = 'E28RFKCWm8iGs5ErkjEVEENJNfLaHrJDFY6koPAPbY5Q';
 
   // Fetch live stats on component mount
   useEffect(() => {
@@ -130,7 +130,7 @@ export default function Home() {
           </div>
           <div className='card'>
             <Image className='w-[100%]' src='/supply_lock.webp' alt='10% supply lock' width={200} height={200}/>
-            <p>CA:</p>
+            <p>CA: HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump</p>
           </div>
         </section>
 
@@ -141,8 +141,7 @@ export default function Home() {
             <div className="card">
               <div className="pill">1</div>
               <h3>Buy $LOTTO</h3>
-              {/* TODO: Add address */}
-              <p className="label">Grab your bag on Solana - CA:</p>
+              <p className="label">Grab your bag on Solana - CA: HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump</p>
             </div>
             <div className="card">
               <div className="pill">2</div>
