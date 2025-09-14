@@ -23,7 +23,7 @@ export default function Home() {
   
   // State for calculator
   const [holdAmount, setHoldAmount] = useState<string>('');
-  const [needToTrade, setNeedToTrade] = useState<string>('$0');
+  const [needToTrade, setNeedToTrade] = useState<string>('0');
 
   const tokenAddress = 'Fv73EXJBRfctJzLVC3P7uQP6er6JU8b4KtDr4LQFpump';
   const poolAddress = '48caJmZzkhuzVqWMoiJhPoc8DkDi66Ut8aVXkroT9vHV';
@@ -78,7 +78,7 @@ export default function Home() {
     const hold = parseFloat(value || '0');
     const pct = 75 / 100;
     const need = hold * pct;    
-    setNeedToTrade(fmt(need));
+    setNeedToTrade(need.toString());
   };
 
   // Handle calculator button click
@@ -269,7 +269,7 @@ export default function Home() {
               </div>
               <div className="kpi card">
                 <div className="label">Remember</div>
-                <div className="v" style={{fontSize: "16px"}}>'75% turnover meets eligibility.</div>
+                <div className="v" style={{fontSize: "16px"}}>75% turnover meets eligibility.</div>
               </div>
             </div>
             <p className="label" style={{marginTop: "10px"}}>Note: Calculator is for guidance only; eligibility is verified on-chain
