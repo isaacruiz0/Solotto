@@ -23,7 +23,7 @@ export default function Home() {
   
   // State for calculator
   const [holdAmount, setHoldAmount] = useState<string>('');
-  const [needToTrade, setNeedToTrade] = useState<string>('0');
+  const [needToTrade, setNeedToTrade] = useState<string>('');
 
   const tokenAddress = 'Fv73EXJBRfctJzLVC3P7uQP6er6JU8b4KtDr4LQFpump';
   const poolAddress = '48caJmZzkhuzVqWMoiJhPoc8DkDi66Ut8aVXkroT9vHV';
@@ -269,7 +269,7 @@ export default function Home() {
             <div className="grid three" style={{marginTop: "16px"}}>
               <div className="kpi card">
                 <div className="label">You need to trade at least</div>
-                <div className="v">{needToTrade} tokens</div>
+                <div className="v">{needToTrade ? `${needToTrade} tokens` : null}</div>
               </div>
               <div className="kpi card">
                 <div className="label">Remember</div>
