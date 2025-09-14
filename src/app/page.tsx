@@ -129,7 +129,7 @@ export default function Home() {
             </div>
           </div>
           <div className='card'>
-            <Image className='w-[100%]' src='/supply_lock.png' alt='10% supply lock' width={200} height={200}/>
+            <Image className='w-[100%]' src='/supply_lock.webp' alt='10% supply lock' width={200} height={200}/>
             <p>CA:</p>
           </div>
         </section>
