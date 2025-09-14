@@ -349,6 +349,8 @@ export default function Home() {
           <a href="/legal">Legal</a>
           <div>·</div>
           <a href="https://x.com/solottoonsol?s=21" target="_blank" rel="noopener">Follow on X</a>
+          <div>·</div>
+          <a href="mailto:SolottoOnSol@gmail.com">Contact</a>
         </div>
       </footer>
     </>
