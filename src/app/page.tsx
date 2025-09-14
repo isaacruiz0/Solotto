@@ -2,10 +2,10 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import './home.css';
 import { 
   formatToDollars, 
-  fmt, 
   fetchLiveStats, 
   getWeeklyVolume, 
   calculatePrizePool, 
@@ -123,6 +123,10 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+          <div className='card'>
+            <Image className='w-[100%]' src='/supply_lock.png' alt='10% supply lock' width={200} height={200}/>
+            <p>CA:</p>
           </div>
         </section>
 
