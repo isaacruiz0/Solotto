@@ -78,7 +78,7 @@ export default function Home() {
     const hold = parseFloat(value || '0');
     const pct = 50 / 100;
     const need = hold * pct;    
-    setNeedToTrade(need.toString());
+    setNeedToTrade(need.toLocaleString());
   };
 
   // Handle calculator button click
@@ -153,11 +153,11 @@ export default function Home() {
                 </div>
                 <div style={{marginBottom: "12px", display: "flex", alignItems: "flex-start"}}>
                   <span className="pill" style={{background: "rgba(20,241,149,.15)", color: "var(--accent)", marginRight: "8px", fontSize: "12px", minWidth: "20px", textAlign: "center"}}>•</span>
-                  <span className="label" style={{lineHeight: "1.4"}}>To stay eligible, you need to trade ≥75% of your holdings during each raffle cycle (Mon–Sun).</span>
+                  <span className="label" style={{lineHeight: "1.4"}}>To stay eligible, you need to trade ≥50% of your holdings during each raffle cycle (Mon–Sun).</span>
                 </div>
                 <div style={{display: "flex", alignItems: "flex-start"}}>
                   <span className="pill" style={{background: "rgba(20,241,149,.15)", color: "var(--accent)", marginRight: "8px", fontSize: "12px", minWidth: "20px", textAlign: "center"}}>•</span>
-                  <span className="label" style={{lineHeight: "1.4"}}>If you enter a new week with the same holdings as last week, you still need to meet the 75% turnover requirement to qualify for the next raffle.</span>
+                  <span className="label" style={{lineHeight: "1.4"}}>If you enter a new week with the same holdings as last week, you still need to meet the 50% turnover requirement to qualify for the next raffle.</span>
                 </div>
               </div>
             </div>
@@ -253,7 +253,7 @@ export default function Home() {
           <div className="card">
             <ol>
               <li>Hold ≥ 0.025% of MC (T4 has a flat $50 minimum; dust wallets excluded)</li>
-              <li>Trade ≥ 75% of your holdings within the cycle</li>
+              <li>Trade ≥ 50% of your holdings within the cycle</li>
               <li>Be in the snapshot at week's end ( Approximately 5 P.M PST )</li>
               <li>Winners: 1 per tier (4 total)</li>
             </ol>
@@ -263,7 +263,7 @@ export default function Home() {
 
         {/* TURNOVER CALCULATOR */}
         <section id="calc" className="section">
-          <h2 className="gradient">Turnover Calculator (what is 75% of your holdings?)</h2>
+          <h2 className="gradient">Turnover Calculator (what is 50% of your holdings?)</h2>
           <div className="card">
             <div className="row" style={{display: "flex", alignItems: "flex-end"}}>
               <div className="field" style={{flex: "1 1"}}>
@@ -289,7 +289,7 @@ export default function Home() {
               </div>
               <div className="kpi card">
                 <div className="label">Remember</div>
-                <div className="v" style={{fontSize: "16px"}}>75% turnover meets eligibility.</div>
+                <div className="v" style={{fontSize: "16px"}}>50% turnover meets eligibility.</div>
               </div>
             </div>
             <p className="label" style={{marginTop: "10px"}}>Note: Calculator is for guidance only; eligibility is verified on-chain
@@ -303,7 +303,7 @@ export default function Home() {
           <div className="card"><b>Is this financial advice?</b><br /><span className="label">Solotto is a fun and safe way to sharpen your trading skills — while giving you a weekly chance to win the raffle. Trading and raffles carry risk.</span></div>
           <div className="card"><b>How are prizes funded?</b><br /><span className="label">From Pump.fun creator fees only. 70% →
               Raffle pool, 30% → Growth & Infra wallet.</span></div>
-          <div className="card"><b>How is eligibility verified?</b><br /><span className="label">On-chain data checks ≥75% turnover
+          <div className="card"><b>How is eligibility verified?</b><br /><span className="label">On-chain data checks ≥50% turnover
               <a href="https://solscan.io/">solscan</a>. Reports posted weekly.</span></div>
           <div className="card"><b>Where do I see the treasury?</b><br /><span className="label">We'll publish the Growth & Infra
               wallet on Solscan at launch.</span></div>
@@ -325,7 +325,7 @@ export default function Home() {
               <div style={{marginTop: "8px"}}>
                 <strong>5. Eligibility Check:</strong> The selected winner's wallet is reviewed to confirm:
                 <ul style={{marginTop: "4px", paddingLeft: "20px"}}>
-                  <li>It meets the 75% holding turnover requirement during the lottery period.</li>
+                  <li>It meets the 50% holding turnover requirement during the lottery period.</li>
                   <li>It held the correct amount of $LOTTO to qualify for its tier.</li>
                   <li>If either condition fails, the winner is disqualified and the next backup wallet is selected.</li>
                 </ul>
