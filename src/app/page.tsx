@@ -304,7 +304,7 @@ export default function Home() {
           <div className="card"><b>How are prizes funded?</b><br /><span className="label">From Pump.fun creator fees only. 70% →
               Raffle pool, 30% → Growth & Infra wallet.</span></div>
           <div className="card"><b>How is eligibility verified?</b><br /><span className="label">On-chain data checks ≥50% turnover
-              <a href="https://solscan.io/">solscan</a>. Reports posted weekly.</span></div>
+              <a href="https://solscan.io/"> solscan</a>. Reports posted weekly.</span></div>
           <div className="card"><b>Where do I see the treasury?</b><br /><span className="label">We'll publish the Growth & Infra
               wallet on Solscan at launch.</span></div>
           <div className="card">
