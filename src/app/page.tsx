@@ -26,7 +26,7 @@ export default function Home() {
   const [needToTrade, setNeedToTrade] = useState<string>('');
 
   const tokenAddress = 'HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump';
-  const poolAddress = 'E28RFKCWm8iGs5ErkjEVEENJNfLaHrJDFY6koPAPbY5Q';
+  const poolAddress = '2CqSCmGSa3V7mdbHSFftSVJJ9qpLyPK5TSSNSRCQWJte';
 
   // Fetch live stats on component mount
   useEffect(() => {
