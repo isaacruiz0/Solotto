@@ -106,8 +106,9 @@ export default function Home() {
       <main className="container">
         {/* HERO */}
         <section className="hero">
-          <div>
-            <h1><span className="gradient">Trade. Hold. Win.</span> Every Week.</h1>
+          <>
+            <span className="gradient">Trade. Hold. Win.</span>
+            <div>Every Week.</div>
             <p><b>Your wallet. Your trades. Your shot.</b> <span className="pill">Every trade is a ticket</span></p>
             <div className="grid" style={{gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", margin: "18px 0"}}>
               <div className="card stat" id="counter">
@@ -127,10 +128,10 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          </div>
-          <div className='card'>
-            <Image className='w-[100%]' src='/supply_lock.webp' alt='10% supply lock' width={200} height={200}/>
-            <p>CA: HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump</p>
+          </>
+          <div className='card max-w-full flex flex-col items-center'>
+            <Image className='w-full' src='/supply_lock.webp' alt='10% supply lock' width={1024} height={1024}/>
+            <p className='break-all' >CA: HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump</p>
           </div>
         </section>
 
@@ -141,7 +142,7 @@ export default function Home() {
             <div className="card">
               <div className="pill">1</div>
               <h3>Buy $LOTTO</h3>
-              <p className="label">Grab your bag on Solana - CA: HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump</p>
+              <p className="label break-all">Grab your bag on Solana - CA: HJSnJaQv3u4ZyvPXiQPTyBsYJpggWsZvVH8yedjBpump</p>
             </div>
             <div className="card">
               <div className="pill">2</div>
