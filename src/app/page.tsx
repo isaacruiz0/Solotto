@@ -99,6 +99,24 @@ export default function Home() {
             <li><a href="#faq">FAQ</a></li>
             <li><Link href="/legal">Legal</Link></li>
             <li><Link href="/whitepaper">Whitepaper</Link></li>
+            <li>
+              <a
+                href="https://solotto-lottery-dapp-frontend.vercel.app/"
+                target="_blank"
+                rel="noopener"
+              >
+                Lottery dApp
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://solotto-lottery-dapp-frontend.vercel.app/dashboard/history"
+                target="_blank"
+                rel="noopener"
+              >
+                Lottery History
+              </a>
+            </li>
           </ul>
         </nav>
       </header>
